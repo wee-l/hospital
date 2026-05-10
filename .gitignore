@@ -1,0 +1,12 @@
+node_modules/
+target/
+dist/
+*.vue.js
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.env
+.env.local
+*.log
+*~

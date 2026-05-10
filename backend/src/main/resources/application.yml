@@ -1,0 +1,30 @@
+server:
+  port: 8083
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: appointment
+  datasource:
+    url: jdbc:mysql://localhost:3306/appointment_db?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+    open-in-view: false
+
+jwt:
+  secret: appointment-secret-key-for-jwt-signing-please-change-in-production-environment
+  expiration-ms: 86400000   # 24h
+
+logging:
+  level:
+    com.hospital.appointment: INFO
